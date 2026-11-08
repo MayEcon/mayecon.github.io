@@ -15,6 +15,10 @@ I am an assistant professor at California State University, Fullerton. My resear
   <br>
 
 ## Working Papers
+- **Can AI Developers' Profits Survive Open-Weight Competition?** <br>
+**Abstract:** Large language models (LLMs) are an easily imitable technology. In a task-assignment model with imitation, I estimate that the capabilities of open-weight models, which can be used for free in place of proprietary models, lag the proprietary frontier by only about five months. If open-weight and proprietary models are equally costly to serve, each automated task must repay its development cost within the roughly five months before open-weight models imitate it. This raises a puzzle: what must we assume for the observed level of investment in AI models to be profitable?
+<br>[Paper](https://mayecon.com/Documents/OpenWeightComp.pdf)
+
 - **Subsidize First And Profit Later: An Incomplete Information Analysis of Technology Subsidization**<br>
 **Abstract:** To drive adoption, producers of new technologies frequently subsidize consumers, pricing below cost in early periods and recouping costs once an installed base is established. This paper develops a two-period incomplete information model of technology adoption in which the entrant’s net benefit of the new technology is private information. This model admits a unique pooling equilibrium. This result delivers a stark challenge for antitrust regulators: both a welfare-improving entrant and a welfare-reducing predator play the same strategy, and no price-based regulatory test can distinguish them.
 <br>[Paper](https://mayecon.com/Documents/SubsidizeNowProfitLater.pdf)
